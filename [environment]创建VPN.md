@@ -1,3 +1,10 @@
+---
+title: 创建VPN
+date: 2018-07-14 15:41:20
+categories: environment
+tags:
+---
+
 1. 网络和共享中心 - 设置新的连接或网络
 
 2. 连接到工作区
